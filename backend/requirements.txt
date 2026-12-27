@@ -1,0 +1,20 @@
+# Stage 1 Core Backend Dependencies
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.10.0
+python-dotenv>=1.0.1
+python-multipart>=0.0.18
+
+# Stage 2 Database
+sqlalchemy>=2.0.36
+
+# Stage 3 Data Processing & Exports
+pandas>=2.2.3
+openpyxl>=3.1.5
+xlrd>=2.0.1
+pypdf>=5.1.0
+fpdf2>=2.8.2
+
+# Testing
+pytest>=8.3.0
+httpx>=0.28.0

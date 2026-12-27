@@ -1,0 +1,25 @@
+date,city,region,product,sales,quantity,customer
+2026-01-05,Hyderabad,South,Analytics Pro,12500,5,Deccan Corp
+2026-01-06,Bengaluru,South,Workflow Suite,18400,8,TechNova
+2026-01-07,Mumbai,West,Analytics Pro,15200,6,Harbor Systems
+2026-01-08,Delhi,North,Automation Core,9800,4,Capital Retail
+2026-01-09,Hyderabad,South,Workflow Suite,,3,Sunbeam Labs
+2026-01-10,Bengaluru,South,Automation Core,14200,5,CloudPeak
+2026-01-11,Pune,West,Analytics Pro,11000,4,Western Goods
+2026-01-06,Bengaluru,South,Workflow Suite,18400,8,TechNova
+2026-01-12,Chennai,South,Automation Core,13600,6,Marina Tech
+2026-01-13,Mumbai,West,Workflow Suite,21500,9,Coastal Freight
+2026-01-14,Delhi,North,Analytics Pro,16300,7,NorthStar Media
+2026-01-15,Hyderabad,South,Automation Core,10400,4,Pearl Logistics
+2026-01-07,Mumbai,West,Analytics Pro,15200,6,Harbor Systems
+2026-01-16,Pune,West,Workflow Suite,12900,5,
+2026-01-17,Chennai,South,Analytics Pro,,5,Coromandel Co
+2026-01-18,Bengaluru,South,Analytics Pro,19800,7,Silicon Works
+2026-01-19,Hyderabad,South,Workflow Suite,16700,6,Deccan Corp
+2026-01-20,Mumbai,West,Automation Core,11800,5,Harbor Systems
+2026-01-21,Delhi,North,Workflow Suite,17400,7,Metro Traders
+2026-01-22,Chennai,South,Workflow Suite,15900,6,Marina Tech
+2026-01-23,Pune,West,Automation Core,9200,3,Western Goods
+2026-01-24,Bengaluru,South,Workflow Suite,22100,9,TechNova
+2026-01-25,Hyderabad,South,Analytics Pro,14800,6,Sunbeam Labs
+2026-01-26,Delhi,North,Automation Core,12100,5,Capital Retail
