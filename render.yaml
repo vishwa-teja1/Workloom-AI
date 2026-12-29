@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: workloom-ai-api
+    runtime: docker
+    plan: free
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: AI_PROVIDER
+        value: deterministic
+      - key: MAX_UPLOAD_SIZE_MB
+        value: "10"
+      - key: CORS_ORIGINS
+        sync: false

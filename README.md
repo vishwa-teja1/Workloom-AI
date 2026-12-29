@@ -52,6 +52,37 @@ Start the development server:
 npm run dev
 ```
 
+## Deploying a public demo
+
+The backend is configured for the **Free** web-service plan on
+[Render](https://render.com/) using the root `render.yaml` blueprint. In
+Render, create a new Blueprint from this repository and deploy the
+`workloom-ai-api` service. Render will prompt for
+`CORS_ORIGINS`; set it to the exact public Vercel site origin, such as
+`https://workloom-ai.vercel.app` (no trailing slash).
+
+For the frontend, import this repository into [Vercel](https://vercel.com/),
+set the project root directory to `frontend`, and add the build environment
+variable `VITE_API_BASE_URL` with the Render service's base URL, such as
+`https://workloom-ai-api.onrender.com` (no trailing slash). Vercel uses
+`frontend/vercel.json` to route client-side pages back to the app.
+
+After both services are deployed, verify the Render `/api/health` endpoint and
+open the Vercel site. If the Vercel hostname changes, update `CORS_ORIGINS` in
+Render to match it exactly and redeploy the backend.
+
+This is suitable for a public demo, not private or production data: the app
+does not have user authentication, so visitors share access to the same API
+and stored records. Render's local filesystem is also ephemeral by default;
+uploaded files, generated outputs, and the SQLite database can be lost when
+the service restarts or redeploys. Use persistent storage and add
+authentication before relying on it for real data.
+
+The free Render service may sleep when idle and has usage limits. The Vercel
+project should use the Hobby (free) plan; avoid enabling paid add-ons or
+upgrading either account. Free-tier usage limits can pause deployments or
+services, and are not a production availability guarantee.
+
 ## Current Status
 
 WorkLoom AI is currently under development. Features and improvements will be added as the project progresses.

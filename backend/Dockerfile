@@ -13,9 +13,8 @@ COPY sample_data ./sample_data
 RUN mkdir -p /app/tmp/uploads /app/tmp/outputs
 
 ENV APP_ENV=production \
-    AI_PROVIDER=deterministic \
-    PORT=7860
+    AI_PROVIDER=deterministic
 
-EXPOSE 7860
+EXPOSE 10000
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000}"]
